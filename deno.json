@@ -1,0 +1,33 @@
+{
+  "name": "deno-simple-app",
+  "version": "1.0.0",
+  "description": "Một ứng dụng web đơn giản sử dụng Deno",
+  "type": "module",
+  "tasks": {
+    "start": "deno run --allow-net server.ts",
+    "dev": "deno run --allow-net --watch server.ts",
+    "fmt": "deno fmt",
+    "lint": "deno lint",
+    "check": "deno check server.ts"
+  },
+  "imports": {
+    "std/": "https://deno.land/std@0.208.0/"
+  },
+  "compilerOptions": {
+    "lib": ["deno.window"],
+    "strict": true
+  },
+  "fmt": {
+    "useTabs": false,
+    "lineWidth": 80,
+    "indentWidth": 2,
+    "semiColons": true,
+    "singleQuote": false,
+    "proseWrap": "preserve"
+  },
+  "lint": {
+    "include": ["**/*.ts"],
+    "exclude": ["**/node_modules/**"]
+  }
+}
+
